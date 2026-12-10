@@ -1,0 +1,26 @@
+{
+  "name": "json-log-viewer-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Client-side JSON Log Viewer Dashboard built with HTML5, CSS3, JavaScript, and React.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/logParser.test.js"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "lucide-react": "^1.88.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}

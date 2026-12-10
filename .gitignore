@@ -1,0 +1,8 @@
+node_modules/
+dist/
+JSON analyzer/
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
